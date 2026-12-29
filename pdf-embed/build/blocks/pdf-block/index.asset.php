@@ -12,9 +12,8 @@
 		'wp-element',
 		'wp-hooks',
 		'wp-i18n',
-		'wp-notices',
 		'wp-primitives',
 		'wp-url'
 	),
-	'version' => '13311288e2b2cd6ced2f'
+	'version' => '9d5116dfa32e9f09835f'
 );

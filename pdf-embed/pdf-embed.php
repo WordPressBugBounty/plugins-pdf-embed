@@ -3,7 +3,7 @@
  * Plugin Name: Pdf Embed
  * Plugin URI:  https://www.francescopepe.com/
  * Description: PDF embedded with official Adobe API.
- * Version:     0.7.2
+ * Version:     0.7.3
  * Author:      Tropicalista
  * Author URI:  https://www.francescopepe.com
  * License:     GPL2
@@ -107,6 +107,16 @@ add_action(
 	}
 );
 
+add_action(
+	'pdf-embed-settings-wp-admin_init',
+	function () {
+		// Available since WordPress 7.0.
+		if ( function_exists( 'wp_set_script_module_translations' ) ) {
+			wp_set_script_module_translations( 'pdf-embed/routes/home/content', 'pdf-embed' );
+		}
+	},
+	20
+);
 
 /**
  * Adds pdf embed to button
